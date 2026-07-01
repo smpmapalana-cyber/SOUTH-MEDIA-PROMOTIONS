@@ -1,0 +1,1075 @@
+
+html_content = '''<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>South Media Promotions | Creative Advertising & Branding Agency Sri Lanka</title>
+    <meta name="description" content="South Media Promotions is a full-service advertising and branding agency in Sri Lanka. We offer graphic design, digital marketing, printing, branding, and promotional campaigns.">
+    <meta name="keywords" content="advertising agency, branding, digital marketing, printing services, Sri Lanka, graphic design, social media marketing">
+    <meta name="author" content="South Media Promotions">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://southmediapromotions.com/">
+    <meta property="og:title" content="South Media Promotions | Creative Advertising & Branding Agency">
+    <meta property="og:description" content="Creative ideas that grow your business. Full-service advertising, branding, and digital marketing in Sri Lanka.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1200">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://southmediapromotions.com/">
+    <meta property="twitter:title" content="South Media Promotions | Creative Advertising & Branding Agency">
+    <meta property="twitter:description" content="Creative ideas that grow your business. Full-service advertising, branding, and digital marketing in Sri Lanka.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1200">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔴</text></svg>">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Schema.org Organization -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "South Media Promotions",
+        "url": "https://southmediapromotions.com",
+        "logo": "https://southmediapromotions.com/logo.png",
+        "description": "Full-service advertising and branding company in Sri Lanka.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "LK",
+            "addressLocality": "Sri Lanka"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+94-XX-XXX-XXXX",
+            "contactType": "customer service",
+            "availableLanguage": ["English", "Sinhala"]
+        },
+        "sameAs": [
+            "https://facebook.com/southmediapromotions",
+            "https://instagram.com/southmediapromotions",
+            "https://linkedin.com/company/southmediapromotions",
+            "https://youtube.com/southmediapromotions"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-text">South Media Promotions</div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Dark Mode Toggle -->
+    <button id="darkModeToggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- ================= HEADER ================= -->
+    <header id="header" class="header">
+        <div class="container">
+            <nav class="navbar" role="navigation" aria-label="Main navigation">
+                <a href="#home" class="logo" aria-label="South Media Promotions Home">
+                    <span class="logo-icon">🔴</span>
+                    <span class="logo-text">South Media <span class="logo-accent">Promotions</span></span>
+                </a>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#why-us" class="nav-link">Why Choose Us</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <a href="tel:+94XXXXXXXXX" class="btn btn-outline btn-sm" aria-label="Call us now">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                    <a href="https://wa.me/94XXXXXXXXX" target="_blank" class="btn btn-whatsapp btn-sm" aria-label="Chat on WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        
+        <!-- Floating Shapes -->
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+            <div class="shape shape-6"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i> Award-Winning Creative Agency
+                </div>
+                <h1 class="hero-title">
+                    Creative Ideas That<br>
+                    <span class="gradient-text">Grow Your Business</span>
+                </h1>
+                <p class="hero-subtitle">
+                    We help businesses build powerful brands through creative advertising, 
+                    digital marketing, printing solutions, branding, and promotional campaigns.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary btn-lg ripple-btn">
+                        <span>Our Services</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline-light btn-lg">
+                        <span>Contact Us</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="hero-stat" data-aos="fade-up" data-aos-delay="200">
+                        <span class="stat-number" data-count="1000">0</span>+
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="hero-stat" data-aos="fade-up" data-aos-delay="300">
+                        <span class="stat-number" data-count="500">0</span>+
+                        <span class="stat-label">Clients</span>
+                    </div>
+                    <div class="hero-stat" data-aos="fade-up" data-aos-delay="400">
+                        <span class="stat-number" data-count="10">0</span>+
+                        <span class="stat-label">Years</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll">
+            <a href="#about" class="scroll-down" aria-label="Scroll down">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">About Us</span>
+                <h2 class="section-title">Who We Are</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-image" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="about-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=700&fit=crop" 
+                             alt="South Media Promotions Team" 
+                             loading="lazy">
+                        <div class="about-img-overlay">
+                            <div class="experience-badge">
+                                <span class="exp-number">10+</span>
+                                <span class="exp-text">Years of<br>Excellence</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-img-decoration"></div>
+                </div>
+                
+                <div class="about-content" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <h3 class="about-title">We Transform Brands Into <span class="text-primary">Market Leaders</span></h3>
+                    <p class="about-text">
+                        South Media Promotions is a full-service advertising and branding company dedicated to helping 
+                        businesses grow through innovative marketing solutions. We specialize in creative design, 
+                        branding, digital advertising, printing, social media marketing, outdoor advertising, 
+                        event branding, and promotional campaigns.
+                    </p>
+                    <p class="about-text">
+                        Our team of creative professionals brings together expertise in design, strategy, and 
+                        technology to deliver results-driven solutions that make your brand stand out in the 
+                        competitive marketplace.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Result Driven</h4>
+                                <p>Strategies that deliver measurable outcomes</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Creative Excellence</h4>
+                                <p>Innovative designs that capture attention</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Client Focused</h4>
+                                <p>Your success is our priority</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#services" class="btn btn-primary">
+                        Explore Our Services <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SERVICES SECTION ================= -->
+    <section id="services" class="services section-padding bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">What We Do</span>
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive solutions to elevate your brand presence</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="service-title">Graphic Design</h3>
+                    <p class="service-desc">Eye-catching visual designs that communicate your brand message effectively and leave lasting impressions.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="service-icon">
+                        <i class="fas fa-pen-nib"></i>
+                    </div>
+                    <h3 class="service-title">Logo Design</h3>
+                    <p class="service-desc">Unique and memorable logos that define your brand identity and create instant recognition.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3 class="service-title">Branding</h3>
+                    <p class="service-desc">Complete brand identity systems including guidelines, color palettes, and visual assets.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="service-icon">
+                        <i class="fas fa-share-nodes"></i>
+                    </div>
+                    <h3 class="service-title">Social Media Marketing</h3>
+                    <p class="service-desc">Strategic social media campaigns that engage your audience and build community around your brand.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="service-title">Digital Marketing</h3>
+                    <p class="service-desc">Data-driven digital strategies including SEO, PPC, and content marketing to boost online visibility.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="service-title">Website Design</h3>
+                    <p class="service-desc">Responsive, modern websites optimized for performance, user experience, and conversions.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 7 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <h3 class="service-title">Printing Services</h3>
+                    <p class="service-desc">High-quality printing solutions for all your marketing materials with vibrant colors and premium finishes.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 8 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="350">
+                    <div class="service-icon">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <h3 class="service-title">Large Format Printing</h3>
+                    <p class="service-desc">Banners, posters, and large-scale prints with stunning clarity for maximum visual impact.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 9 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-sticky-note"></i>
+                    </div>
+                    <h3 class="service-title">Sticker Printing</h3>
+                    <p class="service-desc">Custom stickers and labels in various shapes, sizes, and finishes for branding and promotions.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 10 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="450">
+                    <div class="service-icon">
+                        <i class="fas fa-scroll"></i>
+                    </div>
+                    <h3 class="service-title">Flex Banner Printing</h3>
+                    <p class="service-desc">Durable flex banners perfect for outdoor advertising, events, and promotional displays.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 11 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-icon">
+                        <i class="fas fa-sign"></i>
+                    </div>
+                    <h3 class="service-title">Billboards</h3>
+                    <p class="service-desc">Impactful billboard designs that capture attention and drive brand awareness at scale.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 12 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="550">
+                    <div class="service-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="service-title">LED Sign Boards</h3>
+                    <p class="service-desc">Modern LED signage solutions that make your business visible day and night with energy efficiency.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 13 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 class="service-title">Vehicle Branding</h3>
+                    <p class="service-desc">Transform your vehicles into mobile billboards with professional wraps and graphics.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 14 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="650">
+                    <div class="service-icon">
+                        <i class="fas fa-shirt"></i>
+                    </div>
+                    <h3 class="service-title">T-Shirt Printing</h3>
+                    <p class="service-desc">Custom apparel printing for uniforms, events, and promotional merchandise with lasting quality.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 15 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="700">
+                    <div class="service-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3 class="service-title">Business Cards</h3>
+                    <p class="service-desc">Premium business cards that make a strong first impression with elegant designs and finishes.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 16 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="750">
+                    <div class="service-icon">
+                        <i class="fas fa-file-lines"></i>
+                    </div>
+                    <h3 class="service-title">Flyers & Brochures</h3>
+                    <p class="service-desc">Professional marketing collateral designed to inform, engage, and convert your target audience.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 17 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="800">
+                    <div class="service-icon">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <h3 class="service-title">Packaging Design</h3>
+                    <p class="service-desc">Stunning packaging designs that enhance product appeal and strengthen brand perception.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 18 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="850">
+                    <div class="service-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3 class="service-title">Promotional Gifts</h3>
+                    <p class="service-desc">Branded merchandise and corporate gifts that keep your brand top of mind with clients.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 19 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="900">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3 class="service-title">Photography</h3>
+                    <p class="service-desc">Professional photography services for products, events, corporate portraits, and marketing.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service 20 -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="950">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="service-title">Video Production</h3>
+                    <p class="service-desc">High-quality video content for commercials, social media, corporate presentations, and events.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= WHY CHOOSE US ================= -->
+    <section id="why-us" class="why-us section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Why Us</span>
+                <h2 class="section-title">Why Choose Us</h2>
+                <p class="section-subtitle">Numbers that speak for our excellence</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="stat-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="stat-number-wrapper">
+                        <span class="stat-number" data-count="1000">0</span>+
+                    </div>
+                    <h3 class="stat-title">Projects Completed</h3>
+                    <p class="stat-desc">Successfully delivered projects across diverse industries</p>
+                </div>
+                
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <div class="stat-number-wrapper">
+                        <span class="stat-number" data-count="500">0</span>+
+                    </div>
+                    <h3 class="stat-title">Happy Clients</h3>
+                    <p class="stat-desc">Trusted by businesses of all sizes across Sri Lanka</p>
+                </div>
+                
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-number-wrapper">
+                        <span class="stat-number" data-count="10">0</span>+
+                    </div>
+                    <h3 class="stat-title">Years Experience</h3>
+                    <p class="stat-desc">A decade of expertise in advertising and branding</p>
+                </div>
+                
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <div class="stat-number-wrapper">
+                        <span class="stat-number" data-count="24">0</span>/<span class="stat-number" data-count="7">0</span>
+                    </div>
+                    <h3 class="stat-title">Customer Support</h3>
+                    <p class="stat-desc">Round-the-clock assistance for all your needs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= WORK PROCESS ================= -->
+    <section class="process section-padding bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">How We Work</span>
+                <h2 class="section-title">Our Process</h2>
+                <p class="section-subtitle">A streamlined approach to delivering excellence</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="process-timeline">
+                <div class="process-line"></div>
+                
+                <div class="process-step" data-aos="fade-up" data-aos-delay="0">
+                    <div class="process-number">01</div>
+                    <div class="process-content">
+                        <div class="process-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3>Consultation</h3>
+                        <p>We listen to your needs, understand your goals, and analyze your market to create a tailored strategy.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step" data-aos="fade-up" data-aos-delay="150">
+                    <div class="process-number">02</div>
+                    <div class="process-content">
+                        <div class="process-icon">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <h3>Planning</h3>
+                        <p>We develop a comprehensive plan with timelines, budgets, and milestones to ensure smooth execution.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="process-number">03</div>
+                    <div class="process-content">
+                        <div class="process-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3>Creative Design</h3>
+                        <p>Our talented designers bring your vision to life with stunning visuals and innovative concepts.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step" data-aos="fade-up" data-aos-delay="450">
+                    <div class="process-number">04</div>
+                    <div class="process-content">
+                        <div class="process-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Delivery</h3>
+                        <p>We deliver high-quality results on time, ensuring your complete satisfaction with the final product.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PORTFOLIO SECTION ================= -->
+    <section id="portfolio" class="portfolio section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Our Work</span>
+                <h2 class="section-title">Portfolio</h2>
+                <p class="section-subtitle">Explore our creative projects</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="portfolio-filter" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="printing">Printing</button>
+                <button class="filter-btn" data-filter="digital">Digital Marketing</button>
+                <button class="filter-btn" data-filter="logo">Logo Design</button>
+                <button class="filter-btn" data-filter="social">Social Media</button>
+            </div>
+            
+            <div class="portfolio-grid" id="portfolioGrid">
+                <div class="portfolio-item" data-category="branding" data-aos="fade-up" data-aos-delay="0">
+                    <img src="https://images.unsplash.com/photo-1634942537034-2531766767d1?w=400&h=300&fit=crop" alt="Branding Project" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Branding</span>
+                            <h3>Corporate Brand Identity</h3>
+                            <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="logo" data-aos="fade-up" data-aos-delay="50">
+                    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=400&h=500&fit=crop" alt="Logo Design" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Logo Design</span>
+                            <h3>Modern Logo Collection</h3>
+                            <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="printing" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400&h=400&fit=crop" alt="Printing Project" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Printing</span>
+                            <h3>Premium Business Cards</h3>
+                            <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="digital" data-aos="fade-up" data-aos-delay="150">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop" alt="Digital Marketing" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Digital Marketing</span>
+                            <h3>Campaign Analytics</h3>
+                            <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="social" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=400&h=500&fit=crop" alt="Social Media" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Social Media</span>
+                            <h3>Instagram Campaign</h3>
+                            <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="branding" data-aos="fade-up" data-aos-delay="250">
+                    <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=400&h=300&fit=crop" alt="Branding" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Branding</span>
+                            <h3>Brand Guidelines</h3>
+                            <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="printing" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400&h=400&fit=crop" alt="Printing" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Printing</span>
+                            <h3>Brochure Design</h3>
+                            <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="digital" data-aos="fade-up" data-aos-delay="350">
+                    <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=400&h=300&fit=crop" alt="Digital" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Digital Marketing</span>
+                            <h3>SEO Strategy</h3>
+                            <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section id="testimonials" class="testimonials section-padding bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Testimonials</span>
+                <h2 class="section-title">What Clients Say</h2>
+                <p class="section-subtitle">Feedback from our valued partners</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="testimonials-slider" data-aos="fade-up">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">South Media Promotions transformed our brand completely. Their creative team delivered exceptional designs that truly represent our company's vision. Highly recommended!</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="Client" loading="lazy">
+                            <div class="author-info">
+                                <h4>Rajitha Fernando</h4>
+                                <span>CEO, Lanka Holdings</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">The digital marketing campaigns they created for us resulted in a 300% increase in leads. Their strategic approach and attention to detail are unmatched in the industry.</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face" alt="Client" loading="lazy">
+                            <div class="author-info">
+                                <h4>Shanika Perera</h4>
+                                <span>Marketing Director, Ceylon Foods</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">Outstanding printing quality and fast turnaround times. South Media Promotions has been our go-to partner for all marketing materials for over 5 years now.</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face" alt="Client" loading="lazy">
+                            <div class="author-info">
+                                <h4>Nimal Silva</h4>
+                                <span>Founder, Silva Enterprises</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">Their social media management helped us build a strong online presence. The engagement rates skyrocketed within just three months of working together.</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="Client" loading="lazy">
+                            <div class="author-info">
+                                <h4>Amaya Wickramasinghe</h4>
+                                <span>Brand Manager, Island Fashion</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonials-nav">
+                    <button class="testimonial-prev" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+                    <div class="testimonials-dots" id="testimonialsDots"></div>
+                    <button class="testimonial-next" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CALL TO ACTION ================= -->
+    <section class="cta section-padding">
+        <div class="cta-bg">
+            <div class="cta-gradient"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2 class="cta-title">Let's Build Your Brand Together</h2>
+                <p class="cta-subtitle">Ready to take your business to the next level? Get a free quote today and let's create something amazing.</p>
+                <a href="#contact" class="btn btn-white btn-lg ripple-btn">
+                    <span>Request a Free Quote</span>
+                    <i class="fas fa-paper-plane"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CLIENT LOGOS ================= -->
+    <section class="clients section-padding-sm bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h3 class="clients-title">Trusted By Leading Brands</h3>
+            </div>
+            <div class="clients-carousel" data-aos="fade-up">
+                <div class="clients-track" id="clientsTrack">
+                    <div class="client-logo"><i class="fas fa-building"></i><span>Brand One</span></div>
+                    <div class="client-logo"><i class="fas fa-industry"></i><span>Brand Two</span></div>
+                    <div class="client-logo"><i class="fas fa-store"></i><span>Brand Three</span></div>
+                    <div class="client-logo"><i class="fas fa-hotel"></i><span>Brand Four</span></div>
+                    <div class="client-logo"><i class="fas fa-landmark"></i><span>Brand Five</span></div>
+                    <div class="client-logo"><i class="fas fa-university"></i><span>Brand Six</span></div>
+                    <div class="client-logo"><i class="fas fa-hospital"></i><span>Brand Seven</span></div>
+                    <div class="client-logo"><i class="fas fa-plane"></i><span>Brand Eight</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Get In Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">Let's discuss your next project</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3 class="contact-info-title">Let's Start a Conversation</h3>
+                    <p class="contact-info-text">Have a project in mind? We'd love to hear from you. Reach out to us and let's create something extraordinary together.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:info@southmediapromotions.com">info@southmediapromotions.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Phone</span>
+                                <a href="tel:+94XXXXXXXXX">+94 XX XXX XXXX</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Location</span>
+                                <span>Sri Lanka</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form glass-card" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+94 XX XXX XXXX">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company</label>
+                                <input type="text" id="company" name="company" placeholder="Your Company">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Interested In</label>
+                            <select id="service" name="service">
+                                <option value="">Select a Service</option>
+                                <option value="graphic-design">Graphic Design</option>
+                                <option value="branding">Branding</option>
+                                <option value="digital-marketing">Digital Marketing</option>
+                                <option value="printing">Printing Services</option>
+                                <option value="website">Website Design</option>
+                                <option value="social-media">Social Media Marketing</option>
+                                <option value="video">Video Production</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full ripple-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Map Placeholder -->
+            <div class="map-container" data-aos="fade-up">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d404724.0483651057!2d79.6951!3d6.9271!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae253d10f7a7003%3A0x320b2e4d32d3838d!2sColombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" 
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="South Media Promotions Location">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#home" class="footer-logo">
+                            <span class="logo-icon">🔴</span>
+                            <span class="logo-text">South Media <span class="logo-accent">Promotions</span></span>
+                        </a>
+                        <p class="footer-desc">Your trusted partner for creative advertising, branding, and digital marketing solutions in Sri Lanka.</p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4 class="footer-title">Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4 class="footer-title">Services</h4>
+                        <ul>
+                            <li><a href="#services">Graphic Design</a></li>
+                            <li><a href="#services">Branding</a></li>
+                            <li><a href="#services">Digital Marketing</a></li>
+                            <li><a href="#services">Printing Services</a></li>
+                            <li><a href="#services">Video Production</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-contact">
+                        <h4 class="footer-title">Contact Info</h4>
+                        <ul>
+                            <li><i class="fas fa-envelope"></i> info@southmediapromotions.com</li>
+                            <li><i class="fas fa-phone"></i> +94 XX XXX XXXX</li>
+                            <li><i class="fas fa-location-dot"></i> Sri Lanka</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2026 South Media Promotions. All Rights Reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/94XXXXXXXXX" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>'''
+
+with open('/mnt/agents/output/index.html', 'w', encoding='utf-8') as f:
+    f.write(html_content)
+
+print("index.html created successfully!")
+print(f"Size: {len(html_content)} characters")
